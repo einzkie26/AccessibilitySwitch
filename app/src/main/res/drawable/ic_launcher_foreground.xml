@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Pill switch track -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M36,38h36c8.84,0 16,7.16 16,16s-7.16,16 -16,16H36c-8.84,0 -16,-7.16 -16,-16s7.16,-16 16,-16z" />
+    <!-- White thumb on right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,42c6.63,0 12,5.37 12,12s-5.37,12 -12,12 -12,-5.37 -12,-12 5.37,-12 12,-12z" />
+    <!-- Accessibility glyph inside thumb -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M72,46.5c0.83,0 1.5,0.67 1.5,1.5s-0.67,1.5 -1.5,1.5 -1.5,-0.67 -1.5,-1.5 0.67,-1.5 1.5,-1.5zM78.5,51.5h-4.2v9h-1.5v-4.2h-1.6v4.2h-1.5v-9h-4.2v-1.4h13v1.4z" />
+</vector>

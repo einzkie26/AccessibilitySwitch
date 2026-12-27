@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="50dp"
+    android:viewportWidth="96"
+    android:viewportHeight="50">
+    <!-- Outer subtle dark edge ripple -->
+    <path
+        android:pathData="M48,25 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"
+        android:strokeWidth="1.0"
+        android:strokeColor="#38080C14" />
+    <!-- Bright specular outer ripple ring -->
+    <path
+        android:pathData="M48,25 m-18.5,0 a18.5,18.5 0 1,0 37,0 a18.5,18.5 0 1,0 -37,0"
+        android:strokeWidth="1.8"
+        android:strokeColor="#E0FFFFFF" />
+    <!-- Inner emerald-white refractive ripple ring -->
+    <path
+        android:pathData="M48,25 m-11.5,0 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0"
+        android:strokeWidth="1.4"
+        android:strokeColor="#B8A7F3D0" />
+    <!-- Glossy splashing droplets -->
+    <path
+        android:fillColor="#E0FFFFFF"
+        android:pathData="M22,12 a3.5,4 0 1,0 7,0 a3.5,4 0 1,0 -7,0"
+        android:strokeWidth="0.8"
+        android:strokeColor="#48080C14" />
+    <path
+        android:fillColor="#E6D1FAE5"
+        android:pathData="M67,10 a3.8,4.3 0 1,0 7.6,0 a3.8,4.3 0 1,0 -7.6,0"
+        android:strokeWidth="0.8"
+        android:strokeColor="#48080C14" />
+    <path
+        android:fillColor="#D9FFFFFF"
+        android:pathData="M70,34 a3.4,3.9 0 1,0 6.8,0 a3.4,3.9 0 1,0 -6.8,0"
+        android:strokeWidth="0.8"
+        android:strokeColor="#48080C14" />
+    <path
+        android:fillColor="#D9A7F3D0"
+        android:pathData="M24,35 a3.2,3.7 0 1,0 6.4,0 a3.2,3.7 0 1,0 -6.4,0"
+        android:strokeWidth="0.8"
+        android:strokeColor="#48080C14" />
+    <!-- Overhead specular glints -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M24.8,10.5 a1.1,1.1 0 1,0 2.2,0 a1.1,1.1 0 1,0 -2.2,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M70.0,8.5 a1.2,1.2 0 1,0 2.4,0 a1.2,1.2 0 1,0 -2.4,0" />
+</vector>

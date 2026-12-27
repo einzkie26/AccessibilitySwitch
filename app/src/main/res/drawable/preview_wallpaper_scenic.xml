@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Atmospheric misty alpine sky to deep lake gradient matching app_ui_showcase.jpg -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="#A8B8C7"
+                android:centerY="0.48"
+                android:endColor="#253646"
+                android:startColor="#7B97B2"
+                android:type="linear" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+    <!-- Soft warm sunlit horizon glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.65"
+                android:centerY="0.46"
+                android:endColor="#00EADBC8"
+                android:gradientRadius="160dp"
+                android:startColor="#7AEADBC8"
+                android:type="radial" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+    <!-- Deep teal mountain-lake shadow band across lower half -->
+    <item android:top="68dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:centerColor="#99324656"
+                android:endColor="#D91E2D3B"
+                android:startColor="#00253646"
+                android:type="linear" />
+            <corners
+                android:bottomLeftRadius="18dp"
+                android:bottomRightRadius="18dp" />
+        </shape>
+    </item>
+</layer-list>

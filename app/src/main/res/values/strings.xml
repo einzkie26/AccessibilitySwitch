@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Accessibility Switch</string>
+    <string name="widget_card_name">Accessibility Switch (Card)</string>
+    <string name="widget_card_description">Switch button card to turn all accessibility services OFF for banking apps and restore them with one tap.</string>
+    <string name="widget_mini_name">Accessibility Switch (Button)</string>
+    <string name="widget_mini_description">Compact standalone switch button to toggle all accessibility services ON or OFF.</string>
+    <string name="widget_lock_name">Accessibility Switch (Lock Screen)</string>
+    <string name="widget_lock_description">Compact 1-tap accessibility toggle designed for Samsung Lock Screen and Always On Display.</string>
+    <string name="tile_label">Accessibility</string>
+
+    <string name="switch_on">ON</string>
+    <string name="switch_off">OFF</string>
+    <string name="widget_title">Accessibility</string>
+    <string name="widget_status_on_count">ON · %1$d active</string>
+    <string name="widget_status_on_single">ON · 1 active</string>
+    <string name="widget_status_on_generic">ON · Active</string>
+    <string name="widget_status_off_bank_safe">OFF · Bank safe</string>
+    <string name="widget_status_setup_needed">Tap for Settings</string>
+
+    <string name="toast_turned_off_count">Accessibility OFF (%1$d paused) · Ready for banking</string>
+    <string name="toast_turned_off_generic">Accessibility OFF · Ready for banking</string>
+    <string name="toast_turned_on_count">Accessibility ON (%1$d restored)</string>
+    <string name="toast_turned_on_single">Accessibility ON (1 restored)</string>
+    <string name="toast_permission_needed">1-tap toggle needs one-time ADB permission. Opening Accessibility Settings…</string>
+    <string name="toast_unlock_for_setup">Unlock your phone to finish 1-tap ADB setup in Accessibility Switch.</string>
+    <string name="toast_no_saved_services">No saved services to turn on. Select services in Accessibility Switch.</string>
+    <string name="toast_copied_adb">ADB command copied to clipboard</string>
+    <string name="toast_pin_requested">Widget prompt sent to your launcher</string>
+    <string name="toast_pin_unsupported">Add "Accessibility Switch" from your home screen widget picker</string>
+</resources>

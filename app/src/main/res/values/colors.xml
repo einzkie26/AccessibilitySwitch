@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#169E5A</color>
+    <color name="brand_primary_dark">#128048</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+
+    <color name="app_bg">#F2F5F8</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E3E8EF</color>
+    <color name="card_divider">#EDF1F5</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#64748B</color>
+
+    <color name="nav_indicator_bg">#DCE3EC</color>
+    <color name="segment_track_bg">#DCE3EC</color>
+    <color name="segment_divider">#CBD5E1</color>
+    <color name="icon_tile_bg">#E6F6EE</color>
+    <color name="icon_tile_warn_bg">#FEF3C7</color>
+    <color name="pill_active_fill">#22A95B</color>
+    <color name="pill_inactive_fill">#94A3B8</color>
+    <color name="slider_active_track">#7B8FA6</color>
+    <color name="slider_inactive_track">#DCE3EC</color>
+
+    <color name="status_on_bg">#E7F6EC</color>
+    <color name="status_on_stroke">#86D5A3</color>
+    <color name="status_on_accent">#169E5A</color>
+    <color name="status_on_text">#0F5132</color>
+
+    <color name="status_off_bg">#F1F5F9</color>
+    <color name="status_off_stroke">#CBD5E1</color>
+    <color name="status_off_accent">#64748B</color>
+    <color name="status_off_text">#334155</color>
+
+    <color name="status_warn_bg">#FEF7E6</color>
+    <color name="status_warn_stroke">#F5C26B</color>
+    <color name="status_warn_text">#92400E</color>
+
+    <!-- Widget colors (Light mode) -->
+    <color name="widget_card_on_bg">#F0FDF9</color>
+    <color name="widget_card_on_stroke">#6EE7B7</color>
+    <color name="widget_card_off_bg">#FFFFFF</color>
+    <color name="widget_card_off_stroke">#CBD5E1</color>
+    <color name="widget_title">#0F172A</color>
+    <color name="widget_subtitle_on">#047857</color>
+    <color name="widget_subtitle_off">#64748B</color>
+
+    <color name="switch_track_on">#10B981</color>
+    <color name="switch_track_on_stroke">#059669</color>
+    <color name="switch_track_off">#CBD5E1</color>
+    <color name="switch_track_off_stroke">#94A3B8</color>
+    <color name="switch_thumb_bg">#FFFFFF</color>
+    <color name="switch_thumb_stroke">#E2E8F0</color>
+    <color name="switch_label_on">#FFFFFF</color>
+    <color name="switch_label_off">#475569</color>
+
+    <color name="icon_badge_on_bg">#D1FAE5</color>
+    <color name="icon_badge_off_bg">#E2E8F0</color>
+    <color name="icon_tint_on">#047857</color>
+    <color name="icon_tint_off">#475569</color>
+
+    <!-- Samsung Frosted Glass tokens (Light mode) -->
+    <color name="frosted_card_on_start">#D4EFFDF7</color>
+    <color name="frosted_card_on_end">#B0E0F7EE</color>
+    <color name="frosted_card_off_start">#D1FFFFFF</color>
+    <color name="frosted_card_off_end">#A8EFF3F8</color>
+    <color name="frosted_card_stroke">#99FFFFFF</color>
+    <color name="frosted_card_on_stroke">#995EEAD4</color>
+    <color name="frosted_title">#0F172A</color>
+    <color name="frosted_subtitle_on">#047857</color>
+    <color name="frosted_subtitle_off">#475569</color>
+    <color name="frosted_track_on_start">#E610B981</color>
+    <color name="frosted_track_on_end">#CC059669</color>
+    <color name="frosted_track_off_start">#7A94A3B8</color>
+    <color name="frosted_track_off_end">#6664748B</color>
+    <color name="frosted_track_stroke">#80FFFFFF</color>
+    <color name="frosted_badge_on">#5910B981</color>
+    <color name="frosted_badge_off">#4D94A3B8</color>
+    <color name="frosted_thumb_fill">#F2FFFFFF</color>
+    <color name="frosted_thumb_stroke">#CCFFFFFF</color>
+
+    <!-- Liquid Glass tokens (Light mode · iOS 27 style) -->
+    <color name="liquid_card_on_start">#B8FAFFFD</color>
+    <color name="liquid_card_on_center">#8CE0F8ED</color>
+    <color name="liquid_card_on_end">#9EC2F0DB</color>
+    <color name="liquid_card_off_start">#BAFFFFFF</color>
+    <color name="liquid_card_off_center">#8CEEF3F9</color>
+    <color name="liquid_card_off_end">#9EDBE4EF</color>
+    <color name="liquid_card_highlight_top">#E6FFFFFF</color>
+    <color name="liquid_card_highlight_fade">#00FFFFFF</color>
+    <color name="liquid_card_rim">#F2FFFFFF</color>
+    <color name="liquid_card_on_rim">#F2D1FAE5</color>
+    <color name="liquid_outer_edge">#4D080C14</color>
+    <color name="liquid_title">#0B1220</color>
+    <color name="liquid_subtitle_on">#065F46</color>
+    <color name="liquid_subtitle_off">#1E293B</color>
+    <color name="liquid_track_on_start">#E034D399</color>
+    <color name="liquid_track_on_end">#CC049164</color>
+    <color name="liquid_track_off_start">#99E2E8F0</color>
+    <color name="liquid_track_off_end">#8094A3B8</color>
+    <color name="liquid_track_rim">#E6FFFFFF</color>
+    <color name="liquid_badge_on">#99FFFFFF</color>
+    <color name="liquid_badge_off">#8CFFFFFF</color>
+    <color name="liquid_thumb_start">#FFFFFFFF</color>
+    <color name="liquid_thumb_end">#DCE2E8F0</color>
+    <color name="liquid_thumb_rim">#FFFFFFFF</color>
+    <color name="liquid_thumb_outer_edge">#42080C14</color>
+
+    <color name="code_block_bg">#0F172A</color>
+    <color name="code_block_text">#E2E8F0</color>
+</resources>

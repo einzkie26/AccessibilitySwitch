@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="96dp"
+    android:viewportWidth="320"
+    android:viewportHeight="96">
+    <!-- Outer subtle dark edge ripple -->
+    <path
+        android:pathData="M250,48 m-34,0 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0"
+        android:strokeWidth="1.2"
+        android:strokeColor="#38080C14" />
+    <!-- Bright specular outer ripple ring -->
+    <path
+        android:pathData="M250,48 m-32,0 a32,32 0 1,0 64,0 a32,32 0 1,0 -64,0"
+        android:strokeWidth="2.2"
+        android:strokeColor="#D9FFFFFF" />
+    <!-- Inner emerald-white refractive ripple ring -->
+    <path
+        android:pathData="M250,48 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"
+        android:strokeWidth="1.8"
+        android:strokeColor="#B8A7F3D0" />
+    <!-- Glossy splashing optical glass droplets -->
+    <path
+        android:fillColor="#D9FFFFFF"
+        android:pathData="M214,24 a5.5,6.2 0 1,0 11,0 a5.5,6.2 0 1,0 -11,0"
+        android:strokeWidth="1"
+        android:strokeColor="#52080C14" />
+    <path
+        android:fillColor="#E6D1FAE5"
+        android:pathData="M236,12 a4,4.6 0 1,0 8,0 a4,4.6 0 1,0 -8,0"
+        android:strokeWidth="0.9"
+        android:strokeColor="#48080C14" />
+    <path
+        android:fillColor="#E0FFFFFF"
+        android:pathData="M276,20 a6,6.8 0 1,0 12,0 a6,6.8 0 1,0 -12,0"
+        android:strokeWidth="1"
+        android:strokeColor="#52080C14" />
+    <path
+        android:fillColor="#D9A7F3D0"
+        android:pathData="M286,54 a4.8,5.5 0 1,0 9.6,0 a4.8,5.5 0 1,0 -9.6,0"
+        android:strokeWidth="0.9"
+        android:strokeColor="#48080C14" />
+    <path
+        android:fillColor="#E6FFFFFF"
+        android:pathData="M262,74 a6.2,7.2 0 1,0 12.4,0 a6.2,7.2 0 1,0 -12.4,0"
+        android:strokeWidth="1"
+        android:strokeColor="#52080C14" />
+    <path
+        android:fillColor="#D9D1FAE5"
+        android:pathData="M218,68 a4.6,5.2 0 1,0 9.2,0 a4.6,5.2 0 1,0 -9.2,0"
+        android:strokeWidth="0.9"
+        android:strokeColor="#48080C14" />
+    <!-- Specular overhead glints on droplets -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M218.5,21.5 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M280.5,17.5 a1.8,1.8 0 1,0 3.6,0 a1.8,1.8 0 1,0 -3.6,0" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M266.8,71.2 a1.9,1.9 0 1,0 3.8,0 a1.9,1.9 0 1,0 -3.8,0" />
+</vector>

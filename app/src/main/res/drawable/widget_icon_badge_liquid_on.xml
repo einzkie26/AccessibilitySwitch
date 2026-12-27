@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- iOS 27 darkened outer edge for layered glass separation -->
+    <item>
+        <shape android:shape="oval">
+            <stroke
+                android:width="1dp"
+                android:color="@color/liquid_outer_edge" />
+        </shape>
+    </item>
+    <!-- Layered translucent glass disc with bright inner rim -->
+    <item
+        android:bottom="1dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/liquid_badge_on" />
+            <stroke
+                android:width="1.25dp"
+                android:color="@color/liquid_card_on_rim" />
+        </shape>
+    </item>
+    <!-- Top vertical specular highlight -->
+    <item
+        android:bottom="18dp"
+        android:left="4dp"
+        android:right="4dp"
+        android:top="2dp">
+        <shape android:shape="oval">
+            <gradient
+                android:angle="270"
+                android:endColor="#00FFFFFF"
+                android:startColor="#8CFFFFFF"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

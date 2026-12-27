@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mini_widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:contentDescription="@string/widget_mini_name"
+    android:focusable="true">
+
+    <FrameLayout
+        android:layout_width="108dp"
+        android:layout_height="62dp"
+        android:layout_gravity="center">
+
+        <ViewFlipper
+            android:id="@+id/liquid_state_flipper"
+            android:layout_width="108dp"
+            android:layout_height="62dp"
+            android:layout_gravity="center"
+            android:animateFirstView="false"
+            android:autoStart="false"
+            android:inAnimation="@anim/liquid_fade_in"
+            android:outAnimation="@anim/liquid_fade_out">
+
+            <include layout="@layout/widget_liquid_mini_off_pane" />
+
+            <include layout="@layout/widget_liquid_mini_on_pane" />
+        </ViewFlipper>
+
+        <ImageView
+            android:id="@+id/mini_liquid_press_overlay"
+            android:layout_width="96dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:importantForAccessibility="no"
+            android:visibility="gone" />
+
+        <ViewFlipper
+            android:id="@+id/liquid_drop_flipper"
+            android:layout_width="96dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:animateFirstView="false"
+            android:autoStart="false"
+            android:inAnimation="@anim/liquid_splash_in_mini"
+            android:outAnimation="@anim/liquid_splash_out">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:src="@android:color/transparent" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_liquid_splash_mini" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:scaleType="fitXY"
+                android:src="@drawable/ic_liquid_splash_mini" />
+        </ViewFlipper>
+    </FrameLayout>
+</FrameLayout>

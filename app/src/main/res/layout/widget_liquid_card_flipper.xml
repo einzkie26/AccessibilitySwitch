@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clickable="true"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:contentDescription="@string/widget_card_name"
+    android:focusable="true">
+
+    <!-- 60fps launcher-side elastic squish state flipper with static children (0 = OFF, 1 = ON) -->
+    <ViewFlipper
+        android:id="@+id/liquid_state_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:animateFirstView="false"
+        android:autoStart="false"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:inAnimation="@anim/liquid_squish_in"
+        android:outAnimation="@anim/liquid_squish_out">
+
+        <include layout="@layout/widget_liquid_card_off_pane" />
+
+        <include layout="@layout/widget_liquid_card_on_pane" />
+    </ViewFlipper>
+
+    <!-- Instant zero-IPC finger-down highlight overlay -->
+    <ImageView
+        android:id="@+id/widget_liquid_press_overlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:duplicateParentState="true"
+        android:importantForAccessibility="no"
+        android:paddingStart="4dp"
+        android:paddingTop="5dp"
+        android:paddingEnd="4dp"
+        android:paddingBottom="5dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/widget_liquid_press_card_selector" />
+
+    <!-- 60fps launcher-side dropped-liquid splash flipper (0 = idle, 1 & 2 = splash) -->
+    <ViewFlipper
+        android:id="@+id/liquid_drop_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:animateFirstView="false"
+        android:autoStart="false"
+        android:inAnimation="@anim/liquid_splash_in_card"
+        android:outAnimation="@anim/liquid_splash_out">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:src="@android:color/transparent" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:scaleType="fitXY"
+            android:src="@drawable/ic_liquid_splash_card" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:scaleType="fitXY"
+            android:src="@drawable/ic_liquid_splash_card" />
+    </ViewFlipper>
+</FrameLayout>

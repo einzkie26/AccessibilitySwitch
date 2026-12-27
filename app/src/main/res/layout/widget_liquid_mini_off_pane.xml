@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="108dp"
+    android:layout_height="62dp"
+    android:layout_gravity="center"
+    android:padding="6dp">
+
+    <FrameLayout
+        android:layout_width="96dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center">
+
+        <ImageView
+            android:id="@+id/mini_off_track_liquid_bg"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:scaleType="fitXY" />
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="5dp">
+
+            <FrameLayout
+                android:id="@+id/mini_off_thumb"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_alignParentStart="true"
+                android:layout_centerVertical="true"
+                android:background="@drawable/widget_switch_thumb_liquid">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_accessibility_off" />
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/mini_off_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_centerVertical="true"
+                android:layout_marginEnd="9dp"
+                android:text="@string/switch_off"
+                android:textColor="@color/liquid_title"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+    </FrameLayout>
+</FrameLayout>

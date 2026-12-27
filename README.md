@@ -1,4 +1,4 @@
-# Accessibility Switch Widget (`v1.7.0`)
+# Accessibility Switch Widget (`v1.0.0`)
 
 A lightweight, no-root Android app and home-screen / lock-screen switch widget that lets you **turn all Android Accessibility Services OFF in one tap** so strict banking and e-wallet apps and **restore every service automatically** — either with one tap or automatically when you close your banking app.
 
